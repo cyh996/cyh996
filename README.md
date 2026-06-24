@@ -1,16 +1,53 @@
-## Hi there 👋
+# Younghwan Choi
 
-<!--
-**cyh996/cyh996** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+M.S. in AI-related field
 
-Here are some ideas to get you started:
+Interested in Machine Learning, Retrieval-Augmented Generation (RAG), AI Agents, and MLOps.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Portfolio
+
+* Notion Portfolio: [Notion URL]
+
+## Featured Projects
+
+### Research Paper RAG System
+- Hybrid Retrieval (Vector Search + BM25)
+- Query Rewrite
+- Reranking
+- FastAPI
+- ChromaDB
+
+### MLOps Pipeline
+- MLflow Experiment Tracking
+- FastAPI Model Serving
+- Docker Containerization
+- GitHub Actions CI/CD
+
+### Industry Collaboration Project
+- Reinforcement Learning-based Taxi Dispatch Optimization
+- SUMO Simulation Environment
+- Problem Definition and Research Investigation
+
+### House Price Prediction
+- XGBoost
+- Optuna Hyperparameter Optimization
+- SHAP-based Model Interpretation
+
+
+## Tech Stack
+
+* Python
+* PyTorch
+* FastAPI
+* Docker
+* Kubernetes
+* MLflow
+* ChromaDB
+* Git
+
+## Interests
+
+* LLM Applications
+* RAG Systems
+* AI Agents
+* MLOps
